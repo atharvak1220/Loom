@@ -1,1 +1,0 @@
-/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/loom-bench.dir/link.d "CMakeFiles/loom-bench.dir/bench/main.cpp.o" -o loom-bench  _deps/googlebenchmark-build/src/libbenchmark.a -lrt
