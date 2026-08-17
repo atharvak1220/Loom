@@ -1,0 +1,1 @@
+/usr/bin/c++ -fsanitize=address -Wl,--dependency-file=CMakeFiles/loom-tests.dir/link.d "CMakeFiles/loom-tests.dir/tests/test_main.cpp.o" -o loom-tests  lib/libgtest_main.a lib/libgtest.a

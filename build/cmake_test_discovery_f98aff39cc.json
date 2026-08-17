@@ -1,0 +1,17 @@
+{
+  "tests": 1,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "BasicTest",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "OnePlusOneIsTwo",
+          "file": "\/home\/atharvak\/Loom project\/Loom\/tests\/test_main.cpp",
+          "line": 3
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/atharvak/Loom project/Loom/build-tsan/_deps/googletest-subbuild/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

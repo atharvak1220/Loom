@@ -1,0 +1,9 @@
+Checks: >
+  bugprone-*,
+  performance-*,
+  portability-*,
+  readability-*,
+  modernize-*
+
+WarningsAsErrors: ''
+HeaderFilterRegex: '^(core|sim|cli|tests)/.*'

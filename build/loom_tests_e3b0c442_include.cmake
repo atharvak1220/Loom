@@ -1,0 +1,5 @@
+if(EXISTS "/home/atharvak/Loom project/Loom/build/loom_tests_e3b0c442_tests.cmake")
+  include("/home/atharvak/Loom project/Loom/build/loom_tests_e3b0c442_tests.cmake")
+else()
+  add_test(loom-tests_NOT_BUILT loom-tests_NOT_BUILT)
+endif()

@@ -1,0 +1,30 @@
+Start testing: Aug 17 16:51 IST
+----------------------------------------------------------
+1/1 Testing: BasicTest.OnePlusOneIsTwo
+1/1 Test: BasicTest.OnePlusOneIsTwo
+Command: "/home/atharvak/Loom project/Loom/build-tsan/loom-tests" "--gtest_filter=BasicTest.OnePlusOneIsTwo" "--gtest_also_run_disabled_tests"
+Directory: /home/atharvak/Loom project/Loom/build-tsan
+"BasicTest.OnePlusOneIsTwo" start time: Aug 17 16:51 IST
+Output:
+----------------------------------------------------------
+Running main() from /home/atharvak/Loom project/Loom/build-tsan/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BasicTest.OnePlusOneIsTwo
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BasicTest
+[ RUN      ] BasicTest.OnePlusOneIsTwo
+[       OK ] BasicTest.OnePlusOneIsTwo (0 ms)
+[----------] 1 test from BasicTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"BasicTest.OnePlusOneIsTwo" end time: Aug 17 16:51 IST
+"BasicTest.OnePlusOneIsTwo" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Aug 17 16:51 IST

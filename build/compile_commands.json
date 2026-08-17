@@ -1,0 +1,164 @@
+[
+{
+  "directory": "/home/atharvak/Loom project/Loom/build",
+  "command": "/usr/bin/c++   -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/loom-sim.dir/sim/main.cpp.o -c \"/home/atharvak/Loom project/Loom/sim/main.cpp\"",
+  "file": "/home/atharvak/Loom project/Loom/sim/main.cpp",
+  "output": "CMakeFiles/loom-sim.dir/sim/main.cpp.o"
+},
+{
+  "directory": "/home/atharvak/Loom project/Loom/build",
+  "command": "/usr/bin/c++  -isystem \"/home/atharvak/Loom project/Loom/build/_deps/googletest-src/googletest/include\" -isystem \"/home/atharvak/Loom project/Loom/build/_deps/googletest-src/googletest\" -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/loom-tests.dir/tests/test_main.cpp.o -c \"/home/atharvak/Loom project/Loom/tests/test_main.cpp\"",
+  "file": "/home/atharvak/Loom project/Loom/tests/test_main.cpp",
+  "output": "CMakeFiles/loom-tests.dir/tests/test_main.cpp.o"
+},
+{
+  "directory": "/home/atharvak/Loom project/Loom/build",
+  "command": "/usr/bin/c++ -DBENCHMARK_STATIC_DEFINE -I\"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/include\" -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles/loom-bench.dir/bench/main.cpp.o -c \"/home/atharvak/Loom project/Loom/bench/main.cpp\"",
+  "file": "/home/atharvak/Loom project/Loom/bench/main.cpp",
+  "output": "CMakeFiles/loom-bench.dir/bench/main.cpp.o"
+},
+{
+  "directory": "/home/atharvak/Loom project/Loom/build/_deps/googletest-build/googlemock",
+  "command": "/usr/bin/c++  -I\"/home/atharvak/Loom project/Loom/build/_deps/googletest-src/googlemock/include\" -I\"/home/atharvak/Loom project/Loom/build/_deps/googletest-src/googlemock\" -isystem \"/home/atharvak/Loom project/Loom/build/_deps/googletest-src/googletest/include\" -isystem \"/home/atharvak/Loom project/Loom/build/_deps/googletest-src/googletest\" -std=c++20 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -Wall -Wextra -Wpedantic -o CMakeFiles/gmock.dir/src/gmock-all.cc.o -c \"/home/atharvak/Loom project/Loom/build/_deps/googletest-src/googlemock/src/gmock-all.cc\"",
+  "file": "/home/atharvak/Loom project/Loom/build/_deps/googletest-src/googlemock/src/gmock-all.cc",
+  "output": "_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.o"
+},
+{
+  "directory": "/home/atharvak/Loom project/Loom/build/_deps/googletest-build/googlemock",
+  "command": "/usr/bin/c++  -isystem \"/home/atharvak/Loom project/Loom/build/_deps/googletest-src/googlemock/include\" -isystem \"/home/atharvak/Loom project/Loom/build/_deps/googletest-src/googlemock\" -isystem \"/home/atharvak/Loom project/Loom/build/_deps/googletest-src/googletest/include\" -isystem \"/home/atharvak/Loom project/Loom/build/_deps/googletest-src/googletest\" -std=c++20 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -Wall -Wextra -Wpedantic -o CMakeFiles/gmock_main.dir/src/gmock_main.cc.o -c \"/home/atharvak/Loom project/Loom/build/_deps/googletest-src/googlemock/src/gmock_main.cc\"",
+  "file": "/home/atharvak/Loom project/Loom/build/_deps/googletest-src/googlemock/src/gmock_main.cc",
+  "output": "_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o"
+},
+{
+  "directory": "/home/atharvak/Loom project/Loom/build/_deps/googletest-build/googletest",
+  "command": "/usr/bin/c++  -I\"/home/atharvak/Loom project/Loom/build/_deps/googletest-src/googletest/include\" -I\"/home/atharvak/Loom project/Loom/build/_deps/googletest-src/googletest\" -std=c++20 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -Wall -Wextra -Wpedantic -o CMakeFiles/gtest.dir/src/gtest-all.cc.o -c \"/home/atharvak/Loom project/Loom/build/_deps/googletest-src/googletest/src/gtest-all.cc\"",
+  "file": "/home/atharvak/Loom project/Loom/build/_deps/googletest-src/googletest/src/gtest-all.cc",
+  "output": "_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o"
+},
+{
+  "directory": "/home/atharvak/Loom project/Loom/build/_deps/googletest-build/googletest",
+  "command": "/usr/bin/c++  -isystem \"/home/atharvak/Loom project/Loom/build/_deps/googletest-src/googletest/include\" -isystem \"/home/atharvak/Loom project/Loom/build/_deps/googletest-src/googletest\" -std=c++20 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -Wall -Wextra -Wpedantic -o CMakeFiles/gtest_main.dir/src/gtest_main.cc.o -c \"/home/atharvak/Loom project/Loom/build/_deps/googletest-src/googletest/src/gtest_main.cc\"",
+  "file": "/home/atharvak/Loom project/Loom/build/_deps/googletest-src/googletest/src/gtest_main.cc",
+  "output": "_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o"
+},
+{
+  "directory": "/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-build/src",
+  "command": "/usr/bin/c++ -DBENCHMARK_HAS_PTHREAD_AFFINITY -DBENCHMARK_STATIC_DEFINE -DHAVE_POSIX_REGEX -DHAVE_PTHREAD_AFFINITY -DHAVE_STD_REGEX -DHAVE_STEADY_CLOCK -D_FILE_OFFSET_BITS=64 -D_LARGEFILE64_SOURCE -D_LARGEFILE_SOURCE -DBENCHMARK_VERSION=\\\"v1.9.4\\\" -I\"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/include\" -I\"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src\"   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing -std=c++17 -fvisibility=hidden -fvisibility-inlines-hidden -Wall -Wextra -Wpedantic -o CMakeFiles/benchmark.dir/benchmark.cc.o -c \"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src/benchmark.cc\"",
+  "file": "/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src/benchmark.cc",
+  "output": "_deps/googlebenchmark-build/src/CMakeFiles/benchmark.dir/benchmark.cc.o"
+},
+{
+  "directory": "/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-build/src",
+  "command": "/usr/bin/c++ -DBENCHMARK_HAS_PTHREAD_AFFINITY -DBENCHMARK_STATIC_DEFINE -DHAVE_POSIX_REGEX -DHAVE_PTHREAD_AFFINITY -DHAVE_STD_REGEX -DHAVE_STEADY_CLOCK -D_FILE_OFFSET_BITS=64 -D_LARGEFILE64_SOURCE -D_LARGEFILE_SOURCE -I\"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/include\" -I\"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src\"   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing -std=c++17 -fvisibility=hidden -fvisibility-inlines-hidden -Wall -Wextra -Wpedantic -o CMakeFiles/benchmark.dir/benchmark_api_internal.cc.o -c \"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src/benchmark_api_internal.cc\"",
+  "file": "/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src/benchmark_api_internal.cc",
+  "output": "_deps/googlebenchmark-build/src/CMakeFiles/benchmark.dir/benchmark_api_internal.cc.o"
+},
+{
+  "directory": "/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-build/src",
+  "command": "/usr/bin/c++ -DBENCHMARK_HAS_PTHREAD_AFFINITY -DBENCHMARK_STATIC_DEFINE -DHAVE_POSIX_REGEX -DHAVE_PTHREAD_AFFINITY -DHAVE_STD_REGEX -DHAVE_STEADY_CLOCK -D_FILE_OFFSET_BITS=64 -D_LARGEFILE64_SOURCE -D_LARGEFILE_SOURCE -I\"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/include\" -I\"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src\"   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing -std=c++17 -fvisibility=hidden -fvisibility-inlines-hidden -Wall -Wextra -Wpedantic -o CMakeFiles/benchmark.dir/benchmark_name.cc.o -c \"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src/benchmark_name.cc\"",
+  "file": "/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src/benchmark_name.cc",
+  "output": "_deps/googlebenchmark-build/src/CMakeFiles/benchmark.dir/benchmark_name.cc.o"
+},
+{
+  "directory": "/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-build/src",
+  "command": "/usr/bin/c++ -DBENCHMARK_HAS_PTHREAD_AFFINITY -DBENCHMARK_STATIC_DEFINE -DHAVE_POSIX_REGEX -DHAVE_PTHREAD_AFFINITY -DHAVE_STD_REGEX -DHAVE_STEADY_CLOCK -D_FILE_OFFSET_BITS=64 -D_LARGEFILE64_SOURCE -D_LARGEFILE_SOURCE -I\"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/include\" -I\"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src\"   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing -std=c++17 -fvisibility=hidden -fvisibility-inlines-hidden -Wall -Wextra -Wpedantic -o CMakeFiles/benchmark.dir/benchmark_register.cc.o -c \"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src/benchmark_register.cc\"",
+  "file": "/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src/benchmark_register.cc",
+  "output": "_deps/googlebenchmark-build/src/CMakeFiles/benchmark.dir/benchmark_register.cc.o"
+},
+{
+  "directory": "/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-build/src",
+  "command": "/usr/bin/c++ -DBENCHMARK_HAS_PTHREAD_AFFINITY -DBENCHMARK_STATIC_DEFINE -DHAVE_POSIX_REGEX -DHAVE_PTHREAD_AFFINITY -DHAVE_STD_REGEX -DHAVE_STEADY_CLOCK -D_FILE_OFFSET_BITS=64 -D_LARGEFILE64_SOURCE -D_LARGEFILE_SOURCE -I\"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/include\" -I\"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src\"   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing -std=c++17 -fvisibility=hidden -fvisibility-inlines-hidden -Wall -Wextra -Wpedantic -o CMakeFiles/benchmark.dir/benchmark_runner.cc.o -c \"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src/benchmark_runner.cc\"",
+  "file": "/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src/benchmark_runner.cc",
+  "output": "_deps/googlebenchmark-build/src/CMakeFiles/benchmark.dir/benchmark_runner.cc.o"
+},
+{
+  "directory": "/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-build/src",
+  "command": "/usr/bin/c++ -DBENCHMARK_HAS_PTHREAD_AFFINITY -DBENCHMARK_STATIC_DEFINE -DHAVE_POSIX_REGEX -DHAVE_PTHREAD_AFFINITY -DHAVE_STD_REGEX -DHAVE_STEADY_CLOCK -D_FILE_OFFSET_BITS=64 -D_LARGEFILE64_SOURCE -D_LARGEFILE_SOURCE -I\"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/include\" -I\"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src\"   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing -std=c++17 -fvisibility=hidden -fvisibility-inlines-hidden -Wall -Wextra -Wpedantic -o CMakeFiles/benchmark.dir/check.cc.o -c \"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src/check.cc\"",
+  "file": "/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src/check.cc",
+  "output": "_deps/googlebenchmark-build/src/CMakeFiles/benchmark.dir/check.cc.o"
+},
+{
+  "directory": "/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-build/src",
+  "command": "/usr/bin/c++ -DBENCHMARK_HAS_PTHREAD_AFFINITY -DBENCHMARK_STATIC_DEFINE -DHAVE_POSIX_REGEX -DHAVE_PTHREAD_AFFINITY -DHAVE_STD_REGEX -DHAVE_STEADY_CLOCK -D_FILE_OFFSET_BITS=64 -D_LARGEFILE64_SOURCE -D_LARGEFILE_SOURCE -I\"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/include\" -I\"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src\"   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing -std=c++17 -fvisibility=hidden -fvisibility-inlines-hidden -Wall -Wextra -Wpedantic -o CMakeFiles/benchmark.dir/colorprint.cc.o -c \"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src/colorprint.cc\"",
+  "file": "/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src/colorprint.cc",
+  "output": "_deps/googlebenchmark-build/src/CMakeFiles/benchmark.dir/colorprint.cc.o"
+},
+{
+  "directory": "/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-build/src",
+  "command": "/usr/bin/c++ -DBENCHMARK_HAS_PTHREAD_AFFINITY -DBENCHMARK_STATIC_DEFINE -DHAVE_POSIX_REGEX -DHAVE_PTHREAD_AFFINITY -DHAVE_STD_REGEX -DHAVE_STEADY_CLOCK -D_FILE_OFFSET_BITS=64 -D_LARGEFILE64_SOURCE -D_LARGEFILE_SOURCE -I\"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/include\" -I\"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src\"   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing -std=c++17 -fvisibility=hidden -fvisibility-inlines-hidden -Wall -Wextra -Wpedantic -o CMakeFiles/benchmark.dir/commandlineflags.cc.o -c \"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src/commandlineflags.cc\"",
+  "file": "/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src/commandlineflags.cc",
+  "output": "_deps/googlebenchmark-build/src/CMakeFiles/benchmark.dir/commandlineflags.cc.o"
+},
+{
+  "directory": "/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-build/src",
+  "command": "/usr/bin/c++ -DBENCHMARK_HAS_PTHREAD_AFFINITY -DBENCHMARK_STATIC_DEFINE -DHAVE_POSIX_REGEX -DHAVE_PTHREAD_AFFINITY -DHAVE_STD_REGEX -DHAVE_STEADY_CLOCK -D_FILE_OFFSET_BITS=64 -D_LARGEFILE64_SOURCE -D_LARGEFILE_SOURCE -I\"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/include\" -I\"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src\"   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing -std=c++17 -fvisibility=hidden -fvisibility-inlines-hidden -Wall -Wextra -Wpedantic -o CMakeFiles/benchmark.dir/complexity.cc.o -c \"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src/complexity.cc\"",
+  "file": "/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src/complexity.cc",
+  "output": "_deps/googlebenchmark-build/src/CMakeFiles/benchmark.dir/complexity.cc.o"
+},
+{
+  "directory": "/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-build/src",
+  "command": "/usr/bin/c++ -DBENCHMARK_HAS_PTHREAD_AFFINITY -DBENCHMARK_STATIC_DEFINE -DHAVE_POSIX_REGEX -DHAVE_PTHREAD_AFFINITY -DHAVE_STD_REGEX -DHAVE_STEADY_CLOCK -D_FILE_OFFSET_BITS=64 -D_LARGEFILE64_SOURCE -D_LARGEFILE_SOURCE -I\"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/include\" -I\"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src\"   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing -std=c++17 -fvisibility=hidden -fvisibility-inlines-hidden -Wall -Wextra -Wpedantic -o CMakeFiles/benchmark.dir/console_reporter.cc.o -c \"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src/console_reporter.cc\"",
+  "file": "/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src/console_reporter.cc",
+  "output": "_deps/googlebenchmark-build/src/CMakeFiles/benchmark.dir/console_reporter.cc.o"
+},
+{
+  "directory": "/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-build/src",
+  "command": "/usr/bin/c++ -DBENCHMARK_HAS_PTHREAD_AFFINITY -DBENCHMARK_STATIC_DEFINE -DHAVE_POSIX_REGEX -DHAVE_PTHREAD_AFFINITY -DHAVE_STD_REGEX -DHAVE_STEADY_CLOCK -D_FILE_OFFSET_BITS=64 -D_LARGEFILE64_SOURCE -D_LARGEFILE_SOURCE -I\"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/include\" -I\"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src\"   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing -std=c++17 -fvisibility=hidden -fvisibility-inlines-hidden -Wall -Wextra -Wpedantic -o CMakeFiles/benchmark.dir/counter.cc.o -c \"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src/counter.cc\"",
+  "file": "/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src/counter.cc",
+  "output": "_deps/googlebenchmark-build/src/CMakeFiles/benchmark.dir/counter.cc.o"
+},
+{
+  "directory": "/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-build/src",
+  "command": "/usr/bin/c++ -DBENCHMARK_HAS_PTHREAD_AFFINITY -DBENCHMARK_STATIC_DEFINE -DHAVE_POSIX_REGEX -DHAVE_PTHREAD_AFFINITY -DHAVE_STD_REGEX -DHAVE_STEADY_CLOCK -D_FILE_OFFSET_BITS=64 -D_LARGEFILE64_SOURCE -D_LARGEFILE_SOURCE -I\"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/include\" -I\"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src\"   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing -std=c++17 -fvisibility=hidden -fvisibility-inlines-hidden -Wall -Wextra -Wpedantic -o CMakeFiles/benchmark.dir/csv_reporter.cc.o -c \"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src/csv_reporter.cc\"",
+  "file": "/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src/csv_reporter.cc",
+  "output": "_deps/googlebenchmark-build/src/CMakeFiles/benchmark.dir/csv_reporter.cc.o"
+},
+{
+  "directory": "/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-build/src",
+  "command": "/usr/bin/c++ -DBENCHMARK_HAS_PTHREAD_AFFINITY -DBENCHMARK_STATIC_DEFINE -DHAVE_POSIX_REGEX -DHAVE_PTHREAD_AFFINITY -DHAVE_STD_REGEX -DHAVE_STEADY_CLOCK -D_FILE_OFFSET_BITS=64 -D_LARGEFILE64_SOURCE -D_LARGEFILE_SOURCE -I\"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/include\" -I\"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src\"   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing -std=c++17 -fvisibility=hidden -fvisibility-inlines-hidden -Wall -Wextra -Wpedantic -o CMakeFiles/benchmark.dir/json_reporter.cc.o -c \"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src/json_reporter.cc\"",
+  "file": "/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src/json_reporter.cc",
+  "output": "_deps/googlebenchmark-build/src/CMakeFiles/benchmark.dir/json_reporter.cc.o"
+},
+{
+  "directory": "/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-build/src",
+  "command": "/usr/bin/c++ -DBENCHMARK_HAS_PTHREAD_AFFINITY -DBENCHMARK_STATIC_DEFINE -DHAVE_POSIX_REGEX -DHAVE_PTHREAD_AFFINITY -DHAVE_STD_REGEX -DHAVE_STEADY_CLOCK -D_FILE_OFFSET_BITS=64 -D_LARGEFILE64_SOURCE -D_LARGEFILE_SOURCE -I\"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/include\" -I\"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src\"   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing -std=c++17 -fvisibility=hidden -fvisibility-inlines-hidden -Wall -Wextra -Wpedantic -o CMakeFiles/benchmark.dir/perf_counters.cc.o -c \"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src/perf_counters.cc\"",
+  "file": "/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src/perf_counters.cc",
+  "output": "_deps/googlebenchmark-build/src/CMakeFiles/benchmark.dir/perf_counters.cc.o"
+},
+{
+  "directory": "/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-build/src",
+  "command": "/usr/bin/c++ -DBENCHMARK_HAS_PTHREAD_AFFINITY -DBENCHMARK_STATIC_DEFINE -DHAVE_POSIX_REGEX -DHAVE_PTHREAD_AFFINITY -DHAVE_STD_REGEX -DHAVE_STEADY_CLOCK -D_FILE_OFFSET_BITS=64 -D_LARGEFILE64_SOURCE -D_LARGEFILE_SOURCE -I\"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/include\" -I\"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src\"   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing -std=c++17 -fvisibility=hidden -fvisibility-inlines-hidden -Wall -Wextra -Wpedantic -o CMakeFiles/benchmark.dir/reporter.cc.o -c \"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src/reporter.cc\"",
+  "file": "/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src/reporter.cc",
+  "output": "_deps/googlebenchmark-build/src/CMakeFiles/benchmark.dir/reporter.cc.o"
+},
+{
+  "directory": "/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-build/src",
+  "command": "/usr/bin/c++ -DBENCHMARK_HAS_PTHREAD_AFFINITY -DBENCHMARK_STATIC_DEFINE -DHAVE_POSIX_REGEX -DHAVE_PTHREAD_AFFINITY -DHAVE_STD_REGEX -DHAVE_STEADY_CLOCK -D_FILE_OFFSET_BITS=64 -D_LARGEFILE64_SOURCE -D_LARGEFILE_SOURCE -I\"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/include\" -I\"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src\"   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing -std=c++17 -fvisibility=hidden -fvisibility-inlines-hidden -Wall -Wextra -Wpedantic -o CMakeFiles/benchmark.dir/statistics.cc.o -c \"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src/statistics.cc\"",
+  "file": "/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src/statistics.cc",
+  "output": "_deps/googlebenchmark-build/src/CMakeFiles/benchmark.dir/statistics.cc.o"
+},
+{
+  "directory": "/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-build/src",
+  "command": "/usr/bin/c++ -DBENCHMARK_HAS_PTHREAD_AFFINITY -DBENCHMARK_STATIC_DEFINE -DHAVE_POSIX_REGEX -DHAVE_PTHREAD_AFFINITY -DHAVE_STD_REGEX -DHAVE_STEADY_CLOCK -D_FILE_OFFSET_BITS=64 -D_LARGEFILE64_SOURCE -D_LARGEFILE_SOURCE -I\"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/include\" -I\"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src\"   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing -std=c++17 -fvisibility=hidden -fvisibility-inlines-hidden -Wall -Wextra -Wpedantic -o CMakeFiles/benchmark.dir/string_util.cc.o -c \"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src/string_util.cc\"",
+  "file": "/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src/string_util.cc",
+  "output": "_deps/googlebenchmark-build/src/CMakeFiles/benchmark.dir/string_util.cc.o"
+},
+{
+  "directory": "/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-build/src",
+  "command": "/usr/bin/c++ -DBENCHMARK_HAS_PTHREAD_AFFINITY -DBENCHMARK_STATIC_DEFINE -DHAVE_POSIX_REGEX -DHAVE_PTHREAD_AFFINITY -DHAVE_STD_REGEX -DHAVE_STEADY_CLOCK -D_FILE_OFFSET_BITS=64 -D_LARGEFILE64_SOURCE -D_LARGEFILE_SOURCE -I\"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/include\" -I\"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src\"   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing -std=c++17 -fvisibility=hidden -fvisibility-inlines-hidden -Wall -Wextra -Wpedantic -o CMakeFiles/benchmark.dir/sysinfo.cc.o -c \"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src/sysinfo.cc\"",
+  "file": "/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src/sysinfo.cc",
+  "output": "_deps/googlebenchmark-build/src/CMakeFiles/benchmark.dir/sysinfo.cc.o"
+},
+{
+  "directory": "/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-build/src",
+  "command": "/usr/bin/c++ -DBENCHMARK_HAS_PTHREAD_AFFINITY -DBENCHMARK_STATIC_DEFINE -DHAVE_POSIX_REGEX -DHAVE_PTHREAD_AFFINITY -DHAVE_STD_REGEX -DHAVE_STEADY_CLOCK -D_FILE_OFFSET_BITS=64 -D_LARGEFILE64_SOURCE -D_LARGEFILE_SOURCE -I\"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/include\" -I\"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src\"   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing -std=c++17 -fvisibility=hidden -fvisibility-inlines-hidden -Wall -Wextra -Wpedantic -o CMakeFiles/benchmark.dir/timers.cc.o -c \"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src/timers.cc\"",
+  "file": "/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src/timers.cc",
+  "output": "_deps/googlebenchmark-build/src/CMakeFiles/benchmark.dir/timers.cc.o"
+},
+{
+  "directory": "/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-build/src",
+  "command": "/usr/bin/c++ -DBENCHMARK_STATIC_DEFINE -DHAVE_POSIX_REGEX -DHAVE_PTHREAD_AFFINITY -DHAVE_STD_REGEX -DHAVE_STEADY_CLOCK -D_FILE_OFFSET_BITS=64 -D_LARGEFILE64_SOURCE -D_LARGEFILE_SOURCE -I\"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/include\" -I\"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src\"   -Wall  -Wextra  -Wshadow  -Wfloat-equal  -Wold-style-cast  -Wconversion  -Werror  -Wsuggest-override  -pedantic  -pedantic-errors  -fstrict-aliasing  -Wno-deprecated-declarations  -Wno-deprecated  -Wstrict-aliasing -std=c++17 -fvisibility=hidden -fvisibility-inlines-hidden -Wall -Wextra -Wpedantic -o CMakeFiles/benchmark_main.dir/benchmark_main.cc.o -c \"/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src/benchmark_main.cc\"",
+  "file": "/home/atharvak/Loom project/Loom/build/_deps/googlebenchmark-src/src/benchmark_main.cc",
+  "output": "_deps/googlebenchmark-build/src/CMakeFiles/benchmark_main.dir/benchmark_main.cc.o"
+}
+]
