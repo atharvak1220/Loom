@@ -2,7 +2,9 @@ name: CI
 
 on:
   push:
+    branches: [main]
   pull_request:
+    branches: [main]
 
 jobs:
   build-test:
@@ -12,8 +14,8 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Configure
-        run: cmake -S . -B build
+      - name: Configure Debug
+        run: cmake -S . -B build -DCMAKE_BUILD_TYPE=Debug
 
       - name: Build
         run: cmake --build build --parallel
@@ -31,6 +33,7 @@ jobs:
       - name: Configure ASan
         run: >
           cmake -S . -B build-asan
+          -DCMAKE_BUILD_TYPE=Debug
           -DSANITIZE_ADDRESS=ON
 
       - name: Build

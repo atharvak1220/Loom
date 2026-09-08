@@ -126,11 +126,34 @@ set(BENCHMARK_ENABLE_TESTING OFF CACHE BOOL "" FORCE)
 FetchContent_MakeAvailable(googlebenchmark)
 
 # ============================================================
+# loom-core
+# ============================================================
+
+add_library(loom-core
+    src/FdHandle.cpp
+)
+
+target_include_directories(loom-core
+    PUBLIC
+    include
+)
+
+target_compile_features(loom-core
+    PUBLIC
+    cxx_std_20
+)
+
+# ============================================================
 # loom-sim
 # ============================================================
 
 add_executable(loom-sim
     sim/main.cpp
+)
+
+target_link_libraries(loom-sim
+    PRIVATE
+    loom-core
 )
 
 target_compile_features(loom-sim
@@ -144,10 +167,12 @@ target_compile_features(loom-sim
 
 add_executable(loom-tests
     tests/test_main.cpp
+    tests/fd_handle_test.cpp
 )
 
 target_link_libraries(loom-tests
     PRIVATE
+    loom-core
     GTest::gtest_main
 )
 

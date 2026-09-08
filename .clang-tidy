@@ -3,7 +3,8 @@ Checks: >
   performance-*,
   portability-*,
   readability-*,
-  modernize-*
+  modernize-*,
+  -modernize-use-trailing-return-type
 
 WarningsAsErrors: ''
 HeaderFilterRegex: '^(core|sim|cli|tests)/.*'
