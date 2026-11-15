@@ -122,13 +122,14 @@ The important architectural boundaries are deliberate:
 
 ```text
 loom/
-├── core/               # Daemon, resource manager, scheduler
-├── sim/                # Discrete-event simulator
-├── cli/                # loomctl
+├── include/            # Public headers
+├── src/                # Library implementation and loomd entry point
+├── cli/                # loomctl client
+├── sim/                # Offline simulator
+├── tests/              # Tests mirroring include/, src/, cli/, and sim/
 ├── bench/              # Benchmarks and recorded results
-├── tests/              # Unit, integration, stress, chaos tests
 ├── docs/               # Architecture, ADRs, roadmap, devlog
-├── .github/workflows/  # CI
+├── .github/            # CI workflows
 ├── CMakeLists.txt
 ├── AGENTS.md
 ├── README.md
@@ -166,6 +167,7 @@ Planned components include:
 - trace loader
 - simulated clock
 - GPU model
+- discrete-event simulation with configurable GPU capacity
 - FCFS policy
 - SJF policy
 - weighted-fair policy
@@ -248,9 +250,23 @@ Kubernetes integration is deliberately treated as a later, optional bridge rathe
 
 🚧 **Early development — not production-ready**
 
-The repository currently contains the foundational C++/CMake setup, testing and benchmarking infrastructure, sanitizer configurations, formatting/static-analysis configuration, and an initial RAII-based POSIX file-descriptor abstraction.
+The repository contains the Week 1 C++/CMake foundation, CI, sanitizer
+configurations, formatting/static-analysis configuration, and a tested
+move-only POSIX file-descriptor abstraction. Product Phase 0 now includes an
+Alibaba Spot GPU trace loader, discrete-event clock, GPU-capacity model, FCFS,
+SJF, and weighted-fair dispatch policies, with a comparison report.
 
-The main Product Phase 0 simulator functionality is still under development.
+```bash
+./build/loom-sim path/to/job_info_df.csv --gpus 8
+```
+
+The simulator is non-preemptive. Weighted-fair dispatch ranks ready jobs by
+`duration × requested GPUs / weight`; the optional CSV `weight` column defaults
+to `1`. Fractional GPU requests are represented in hundredths of a GPU; the
+`--gpus` capacity remains a whole-GPU count. This is an offline policy
+experiment, not a continuous fair-share or real-hardware guarantee. The policy
+report compares average wait, average turnaround, makespan, and simulated GPU
+utilization.
 
 Current execution sequence:
 

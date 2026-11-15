@@ -147,13 +147,28 @@ target_compile_features(loom-core
 # loom-sim
 # ============================================================
 
+add_library(loom-sim-core
+    sim/TraceLoader.cpp
+    sim/Simulator.cpp
+)
+
+target_include_directories(loom-sim-core
+    PUBLIC
+    sim
+)
+
+target_compile_features(loom-sim-core
+    PUBLIC
+    cxx_std_20
+)
+
 add_executable(loom-sim
     sim/main.cpp
 )
 
 target_link_libraries(loom-sim
     PRIVATE
-    loom-core
+    loom-sim-core
 )
 
 target_compile_features(loom-sim
@@ -168,11 +183,14 @@ target_compile_features(loom-sim
 add_executable(loom-tests
     tests/test_main.cpp
     tests/fd_handle_test.cpp
+    tests/sim/trace_loader_test.cpp
+    tests/sim/simulator_test.cpp
 )
 
 target_link_libraries(loom-tests
     PRIVATE
     loom-core
+    loom-sim-core
     GTest::gtest_main
 )
 
@@ -191,11 +209,13 @@ gtest_discover_tests(loom-tests)
 
 add_executable(loom-bench
     bench/main.cpp
+    bench/simulator_bench.cpp
 )
 
 target_link_libraries(loom-bench
     PRIVATE
     benchmark::benchmark
+    loom-sim-core
 )
 
 target_compile_features(loom-bench

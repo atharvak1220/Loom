@@ -2,7 +2,7 @@
 
 **Status of this document:** living, not aspirational fiction. It describes Loom as it actually exists at the current git tag, plus clearly-marked `Planned` sections for phases that haven't shipped yet. Per the build plan's phase-closeout template (Section 7), this file gets updated at the end of every phase that changes the design it describes — if an implementation ends up diverging from what's written here, this document is what moves, not a footnote explaining the gap.
 
-**Current implementation status:** Day 0 — pre-Phase 0. Nothing below is built yet; this is the target-state skeleton the build plan's Day 0 checklist calls for. Update the line above at every phase closeout (`Phase N shipped, v0.X tagged`) so a reader can tell implemented from planned at a glance.
+**Current implementation status:** Phase 0 implementation and full public-trace validation are complete in the working tree: Alibaba Spot trace loading, a discrete-event clock and GPU-capacity model, and FCFS/SJF/weighted-fair dispatch are implemented. Formal phase closeout/milestone approval remains; no release tag has been created.
 
 **Companion documents:** `loom-master-roadmap.md` (product phases, full deliverables per phase), `loom-learning-roadmap.md` (learning phases), `loom-final-product-plan.md` (positioning, competitive analysis, the five adjustments this architecture already reflects), `docs/adr/` (one record per non-obvious decision — this document summarizes them, ADRs hold the full reasoning), `bench/results/` (the numbers behind every performance claim made here).
 
@@ -166,9 +166,9 @@ Structured events (allocation granted/released, quota rejections, scheduler deci
 The CLI client. Talks to `loomd` only through the IPC Server's protocol (Section 4.2) — it has no privileged access of its own and no direct device or ledger access. Every new capability `loomd` gains (scheduling policies in Phase 3, telemetry queries in Phase 5, multi-GPU topology in Phase 7) surfaces here as a new subcommand, not a new access path.
 
 ### 4.10 `loom-sim` (Phase 0)
-**Status:** Planned
+**Status:** In Progress
 
-A discrete-event simulator — trace loader, sim clock, GPU model, pluggable policy interface (FCFS, SJF, weighted-fair as the initial set). Its role doesn't end when Phase 0 closes out: it's the cheap, fast place to prototype and regression-test scheduling policy changes before they're built into the real Scheduler (Section 4.6), and the standing baseline every later benchmark compares against.
+A discrete-event, non-preemptive simulator loads Alibaba's public Spot GPU `job_info_df.csv` records into typed jobs, advances a simulated clock between arrivals and completions, and tracks a configurable whole-GPU capacity with requests represented in hundredths of a GPU. It compares FCFS, shortest-job-first, and weighted-fair dispatch using average wait, average turnaround, makespan, and simulated GPU utilization. Weighted-fair dispatch orders eligible jobs by normalized GPU service (`duration × requested GPUs / weight`); the optional input `weight` column defaults to one. This is a policy-experiment heuristic, not a continuous fair-share guarantee. The simulator remains the inexpensive place to prototype and regression-test scheduling policies before they are built into the real Scheduler (Section 4.6), and the standing baseline for later comparisons.
 
 ### 4.11 Container Integration (Phase 6)
 **Status:** Planned

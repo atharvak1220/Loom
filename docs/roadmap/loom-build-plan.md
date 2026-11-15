@@ -40,12 +40,13 @@ Do this before Week 1's learning content, in one sitting:
 **Repository layout:**
 ```
 loom/
-  core/           # C++ daemon, resource manager, scheduler — the real product
-  sim/             # Phase 0 discrete-event simulator (can be its own CMake target)
-  cli/             # loomctl
+  include/        # Public headers
+  src/            # Library implementation + loomd daemon entry point
+  cli/            # loomctl client
+  sim/            # Offline simulator (can be its own CMake target)
   bench/
     results/       # bench/results/phase-N.md — raw numbers + methodology, per Section 7
-  tests/           # unit + integration + chaos tests, mirrors core/ structure
+  tests/           # GoogleTest tests, mirroring include/, src/, cli/, sim/
   docs/
     architecture.md  # the single living technical-architecture doc — see Section 7's phase closeout template
     adr/              # one short ADR per design decision, per Section 3's Definition of Done

@@ -1,6 +1,7 @@
 # CMake build directories
 build/
 build-asan/
+build-release/
 build-tsan/
 
 # CMake generated files
@@ -18,4 +19,4 @@ Testing/
 .idea/
 
 # OS
-.DS_Store   
+.DS_Store
